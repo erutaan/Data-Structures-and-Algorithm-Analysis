@@ -9,7 +9,7 @@ class Calculation {
     }
 
     public double getResult() {
-        return result; //untuk mengambil value result. tidak digunakan untuk saat ini
+        return result; //untuk mengambil value result
     }
 
     public void add(double input1, double input2) {
