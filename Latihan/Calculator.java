@@ -50,6 +50,10 @@ class Calculation3Number extends Calculation { //Inheritance & Polymorphism - Ov
 public class Calculator {
 
     public static void main(String[] args) {
+        System.out.println("--------Java Coding Practice-------");
+        System.out.println("----Aditia Maulana - 2902839371----");
+        System.out.println("-----------For Binus Forum---------");
+        
         Scanner input = new Scanner(System.in);
         Boolean exit = false;
         
